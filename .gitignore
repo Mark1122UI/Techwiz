@@ -1,0 +1,44 @@
+# Environment & Secrets (NEVER COMMIT)
+atlas-credentials.env
+*.env
+.env*
+!.env.example
+
+# Dependencies
+node_modules/
+package-lock.json.bak
+
+# Worktrees & WIP
+.worktrees/
+.work-in-progress/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data & builds
+dist/
+build/
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+artifacts/
+*.tsbuildinfo
+Server/uploads/*
+!Server/uploads/.gitkeep
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Private submission bundles and database exports
+Submission/
+.submission-private/
+~$*.docx
+Documentation/Frontend/word-assets/
